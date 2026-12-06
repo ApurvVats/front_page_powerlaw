@@ -447,3 +447,11 @@ img{ max-width: 100%; display: block; }
   flex-wrap: wrap;
   gap: 10px;
 }
+
+.footer-link{
+  color: #8A93B8;
+}
+.footer-link:hover{
+  color: var(--white);
+  text-decoration: underline;
+}
